@@ -20,6 +20,23 @@ from typing import Dict, Any
 # Models organized by provider and series for better structure and maintainability  
 MODELS_BY_PROVIDER_AND_SERIES: Dict[str, Dict[str, Dict[str, Dict[str, Any]]]] = {
     "OpenAI": {
+        "GPT-5 Series": {
+            "gpt-5.2": {
+                "provider": "openai",
+                "model_name": "gpt-5.2",
+                "description": "GPT-5.2 flagship model for reasoning and agentic tasks",
+                "input_cost_per_1m": 1.75,
+                "output_cost_per_1m": 14.00
+            },
+            "gpt-5-mini": {
+                "provider": "openai",
+                "model_name": "gpt-5-mini",
+                "description": "Faster, cost-efficient GPT-5 model",
+                "input_cost_per_1m": 0.25,
+                "output_cost_per_1m": 2.00
+            }
+        },
+
         "GPT-4.1 Series": {
             "gpt-4.1": {
                 "provider": "openai",

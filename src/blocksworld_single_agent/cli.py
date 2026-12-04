@@ -205,9 +205,9 @@ def main():
     
     # Check if model is O-Series and warn about temperature override
     openai_models = MODELS_BY_PROVIDER_AND_SERIES.get("OpenAI", {})
-    o_series_models = openai_models.get("O-Series", {})
-    if args.model in o_series_models and args.temp != 1.0:
-        print(f"⚠️  Warning: {args.model} is an O-Series model. Temperature will be automatically set to 1.0 (overriding {args.temp})")
+    reasoning_models = {**openai_models.get("O-Series", {}), **openai_models.get("GPT-5 Series", {})}
+    if args.model in reasoning_models and args.temp != 1.0:
+        print(f"⚠️  Warning: {args.model} is a reasoning model. Temperature will be automatically set to 1.0 (overriding {args.temp})")
         print()
     
     # Run interactive chat

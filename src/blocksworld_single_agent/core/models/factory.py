@@ -90,10 +90,10 @@ def create_model(model_name: str, temperature: float = 0.1):
         # Enable stream_usage for OpenAI models (Anthropic/Google provide usage_metadata automatically)
         model_kwargs["stream_usage"] = True
         
-        # OpenAI reasoning models (O-series) require temperature=1.0 and don't allow custom temperature
+        # OpenAI reasoning models (O-series, GPT-5 series) require temperature=1.0 and don't allow custom temperature
         openai_models = MODELS_BY_PROVIDER_AND_SERIES.get("OpenAI", {})
-        o_series_models = openai_models.get("O-Series", {})
-        if model_name in o_series_models:
+        reasoning_models = {**openai_models.get("O-Series", {}), **openai_models.get("GPT-5 Series", {})}
+        if model_name in reasoning_models:
             temperature = 1.0
         if model_name == "o3":
             model_kwargs["disable_streaming"] = True

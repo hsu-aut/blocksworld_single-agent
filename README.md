@@ -101,11 +101,15 @@ src/llmstudy_mcp_client/
 The client supports multiple LLM providers with extensive model options:
 
 ### OpenAI
-- **GPT-4.1 Series**: `gpt-4.1`, `gpt-4.1-mini`, `gpt-4.1-nano`
-- **GPT-4o Series**: `gpt-4o`, `gpt-4o-mini`, `gpt-4o-audio-preview`
-- **GPT-4 Turbo**: `gpt-4-turbo`, `gpt-4-turbo-2024-04-09`
-- **O-Series**: `o1`, `o1-mini`, `o1-preview`, `o3`, `o3-mini`
-- **GPT-3.5**: `gpt-3.5-turbo`
+
+| Model | CLI name | Input $/1M tokens | Output $/1M tokens |
+| --- | --- | --- | --- |
+| o3 | `o3` | $2.00 | $8.00 |
+| o4-mini | `o4-mini` | $1.10 | $4.40 |
+| GPT-5.2 | `gpt-5.2` | $1.75 | $14.00 |
+| GPT-5 Mini | `gpt-5-mini` | $0.25 | $2.00 |
+
+These are reasoning models, so the temperature is always set to 1.0.
 
 ### Anthropic
 - **Claude 3.5**: `claude-3-5-sonnet-20241022`, `claude-3-5-haiku-20241022`
