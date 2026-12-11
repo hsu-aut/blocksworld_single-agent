@@ -14,6 +14,17 @@ Created for usage with the Blocksworld Simulation:
 - [Simulation](https://github.com/hsu-aut/blocksworld_simulation) 
 - [MCP Server](https://github.com/hsu-aut/llmstudy_mcp-server)
 
+## Results
+
+The single-agent results of the Blocksworld study:
+
+- **Raw results** in [`tests_results/`](tests_results/), one CSV row per run:
+  - [`sa_o3_o4_mini_24092026.csv`](tests_results/sa_o3_o4_mini_24092026.csv): o3 and o4-mini.
+  - [`sa_gpt5_5_mini_24092026.csv`](tests_results/sa_gpt5_5_mini_24092026.csv): GPT-5.2 and GPT-5 mini.
+- **Supplementary table** in [`data/supplementary table.pdf`](data/supplementary%20table.pdf): results per model and scenario category, for single-agent (S) and multi-agent (M).
+
+Each model: 5 scenario categories × 10 scenarios × 3 runs = 150 runs.
+
 ## Installation
 
 Install dependencies using Poetry:
@@ -101,15 +112,8 @@ src/llmstudy_mcp_client/
 The client supports multiple LLM providers with extensive model options:
 
 ### OpenAI
-
-| Model | CLI name | Input $/1M tokens | Output $/1M tokens |
-| --- | --- | --- | --- |
-| o3 | `o3` | $2.00 | $8.00 |
-| o4-mini | `o4-mini` | $1.10 | $4.40 |
-| GPT-5.2 | `gpt-5.2` | $1.75 | $14.00 |
-| GPT-5 Mini | `gpt-5-mini` | $0.25 | $2.00 |
-
-These are reasoning models, so the temperature is always set to 1.0.
+- **o-series**: `o3`, `o4-mini`
+- **GPT-5**: `gpt-5.2`, `gpt-5-mini`
 
 ### Anthropic
 - **Claude 3.5**: `claude-3-5-sonnet-20241022`, `claude-3-5-haiku-20241022`
