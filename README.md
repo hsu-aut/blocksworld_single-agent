@@ -18,7 +18,7 @@ Created for usage with the Blocksworld Simulation:
 
 The single-agent results of the Blocksworld study:
 
-- **Raw results** in [`tests_results/`](tests_results/), one CSV row per run:
+- **Raw results** in [`data/`](tests_results/), one CSV row per run:
   - [`sa_o3_o4_mini_24092026.csv`](tests_results/sa_o3_o4_mini_24092026.csv): o3 and o4-mini.
   - [`sa_gpt5_5_mini_24092026.csv`](tests_results/sa_gpt5_5_mini_24092026.csv): GPT-5.2 and GPT-5 mini.
 - **Supplementary table** in [`data/supplementary table.pdf`](data/supplementary%20table.pdf): results per model and scenario category, for single-agent (S) and multi-agent (M).
